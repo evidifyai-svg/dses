@@ -134,6 +134,31 @@ pending.
 whether a marking phrase, an application number, or a grant number. The
 provisionals lapsed by choice, so there is nothing to mark.
 
+## 12. Independent reads
+
+This entry covers sequences recorded under the clinical-sequence-resolution companion
+profile with a decision-context snapshot bound to the first commitment. The companion
+snapshot specification derives a basis class for that commitment from what was asserted
+about earlier AI output and what the snapshot records as available.
+
+**Allowed.** For a sequence whose basis class is `naive-unmediated`: that the assessment
+was committed before the AI output was presented, that no earlier release of AI output to
+that reader was asserted for the case, and that no AI-selected, AI-written, or
+AI-generated material was recorded as available to the reader before the commitment.
+"Naive-unmediated baseline" names exactly that and nothing more. For every other
+sequence, including one that binds no snapshot: that the assessment was committed before
+the AI output was presented, with its basis class stated. Every such claim says it rests
+on what the producing and capturing applications asserted.
+
+**Forbidden.** "Independent read", "independent judgment", "AI-free baseline", or any
+phrase telling a reader the person formed the assessment without AI help. For a sequence
+that is not `naive-unmediated` the phrase contradicts the record. For one that is, it
+still says more than the record does: the record shows what was recorded as available and
+when, never what the reader consulted, relied on, or was influenced by, and never that the
+enumeration was complete. Also forbidden: pooling `naive-mediated`, `conditioned`, or
+`unknown` sequences into a baseline described as independent without saying so, and
+reading a record that a source was opened as evidence that it was reviewed.
+
 ---
 
 ## Using this file
